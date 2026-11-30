@@ -70,6 +70,10 @@
                 string[] words = text.Split(new char[] { ' ', '\t', '\n', '\r' }, StringSplitOptions.RemoveEmptyEntries);
                 return words.Length;
             }
+            static string ToUpperCase(string text)
+            {
+                return text.ToUpper();
+            }
         }
     }
 }
