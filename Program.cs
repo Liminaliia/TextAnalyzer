@@ -46,7 +46,10 @@
                         }
                     case "4":
                         {
-                            Console.WriteLine("Функция пока не реализована.");
+                            Console.Write("Введите текст: ");
+                            string input = Console.ReadLine();
+                            string result = ToLowerCase(input);
+                            Console.WriteLine($"Нижний регистр: {result}");
                             break;
                         }
                     case "0":
