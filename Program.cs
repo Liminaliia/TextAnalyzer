@@ -18,30 +18,45 @@
 
                 string choice = Console.ReadLine();
 
-                switch (choice)
+                    switch (choice)
                 {
                     case "1":
-                        Console.Write("Введите текст: ");
-                        string input = Console.ReadLine();
-                        int count = CountCharacters(input);
-                        Console.WriteLine($"Количество символов: {count}");
-                        break;
+                        {
+                            Console.Write("Введите текст: ");
+                            string input = Console.ReadLine();
+                            int count = CountCharacters(input);
+                            Console.WriteLine($"Количество символов: {count}");
+                            break;
+                        }
                     case "2":
-                        Console.WriteLine("Функция пока не реализована.");
-                        break;
+                        {
+                            Console.Write("Введите текст: ");
+                            string input = Console.ReadLine();
+                            int words = CountWords(input);
+                            Console.WriteLine($"Количество слов: {words}");
+                            break;
+                        }
                     case "3":
-                        Console.WriteLine("Функция пока не реализована.");
-                        break;
+                        {
+                            Console.WriteLine("Функция пока не реализована.");
+                            break;
+                        }
                     case "4":
-                        Console.WriteLine("Функция пока не реализована.");
-                        break;
+                        {
+                            Console.WriteLine("Функция пока не реализована.");
+                            break;
+                        }
                     case "0":
-                        running = false;
-                        Console.WriteLine("До свидания!");
-                        break;
+                        {
+                            running = false;
+                            Console.WriteLine("До свидания!");
+                            break;
+                        }
                     default:
-                        Console.WriteLine("Неизвестный пункт меню. Попробуйте снова.");
-                        break;
+                        {
+                            Console.WriteLine("Неизвестный пункт меню. Попробуйте снова.");
+                            break;
+                        }
                 }
 
                 Console.WriteLine();
@@ -49,6 +64,11 @@
             static int CountCharacters(string text)
             {
                 return text.Length;
+            }
+            static int CountWords(string text)
+            {
+                string[] words = text.Split(new char[] { ' ', '\t', '\n', '\r' }, StringSplitOptions.RemoveEmptyEntries);
+                return words.Length;
             }
         }
     }
