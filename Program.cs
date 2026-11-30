@@ -4,7 +4,45 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            bool running = true;
+
+            while (running)
+            {
+                Console.WriteLine("TextAnalyzer");
+                Console.WriteLine("1. Подсчитать символы");
+                Console.WriteLine("2. Подсчитать слова");
+                Console.WriteLine("3. Перевести в верхний регистр");
+                Console.WriteLine("4. Перевести в нижний регистр");
+                Console.WriteLine("0. Выход");
+                Console.Write("Выберите действие: ");
+
+                string choice = Console.ReadLine();
+
+                switch (choice)
+                {
+                    case "1":
+                        Console.WriteLine("Функция пока не реализована.");
+                        break;
+                    case "2":
+                        Console.WriteLine("Функция пока не реализована.");
+                        break;
+                    case "3":
+                        Console.WriteLine("Функция пока не реализована.");
+                        break;
+                    case "4":
+                        Console.WriteLine("Функция пока не реализована.");
+                        break;
+                    case "0":
+                        running = false;
+                        Console.WriteLine("До свидания!");
+                        break;
+                    default:
+                        Console.WriteLine("Неизвестный пункт меню. Попробуйте снова.");
+                        break;
+                }
+
+                Console.WriteLine();
+            }
         }
     }
 }
