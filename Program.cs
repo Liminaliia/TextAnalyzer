@@ -38,7 +38,10 @@
                         }
                     case "3":
                         {
-                            Console.WriteLine("Функция пока не реализована.");
+                            Console.Write("Введите текст: ");
+                            string input = Console.ReadLine();
+                            string result = ToUpperCase(input);
+                            Console.WriteLine($"Верхний регистр: {result}");
                             break;
                         }
                     case "4":
@@ -74,6 +77,11 @@
             {
                 return text.ToUpper();
             }
+            static string ToLowerCase(string text)
+            {
+                return text.ToLower();
+            }
+
         }
     }
 }
