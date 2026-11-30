@@ -21,7 +21,10 @@
                 switch (choice)
                 {
                     case "1":
-                        Console.WriteLine("Функция пока не реализована.");
+                        Console.Write("Введите текст: ");
+                        string input = Console.ReadLine();
+                        int count = CountCharacters(input);
+                        Console.WriteLine($"Количество символов: {count}");
                         break;
                     case "2":
                         Console.WriteLine("Функция пока не реализована.");
