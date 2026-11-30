@@ -43,6 +43,10 @@
 
                 Console.WriteLine();
             }
+            static int CountCharacters(string text)
+            {
+                return text.Length;
+            }
         }
     }
 }
